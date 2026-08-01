@@ -1,0 +1,3 @@
+export function BlackoutForm({ action }: { action: (formData: FormData) => void | Promise<void> }) {
+  return <form action={action}><div className="form-grid"><label className="field"><span>Starts</span><input name="startsAt" type="datetime-local" required /></label><label className="field"><span>Ends</span><input name="endsAt" type="datetime-local" required /></label><label className="field full"><span>Reason <small className="meta">Optional</small></span><input name="reason" maxLength={200} placeholder="Holiday, focus time, or travel" /></label></div><button className="button" style={{ marginTop: 20 }}>Block time <span className="button-icon">↗</span></button></form>;
+}
